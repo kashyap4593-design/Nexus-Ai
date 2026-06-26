@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+:root{
+  --arctic:#F1F6F4; --forsythia:#FFC801; --nocturnal:#114C5A;
+  --deep-saffron:#FF9E1B; --oceanic-noir:#0A2E38; --mystic-mint:#D7E8E0;
+}
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce){ *{ transition:none!important; animation:none!important; } }
